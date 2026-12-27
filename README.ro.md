@@ -8,7 +8,8 @@ Descarci rapid cardurile SD după orice ședință foto sau video: evenimente, c
 ✅ **Face a doua copie** pe alt disc, în același timp<br>
 ✅ **Verifică fiecare fișier** cu MD5, pe ambele discuri<br>
 ✅ **Aranjează folderele** pe eveniment și aparat: poze, video, sunet, dronă<br>
-✅ **Îți spune ce card poți formata**. Nu șterge niciodată nimic de pe card
+✅ **Îți spune ce card poți formata**. Nu șterge niciodată nimic de pe card<br>
+✅ **Fereastră sau linie de comandă (CLI)**: același motor, cu `--json` pentru scripturi
 
 > [!NOTE]
 > **Versiune de început (0.1).** La primele evenimente, verifică și tu copiile înainte să formatezi un card.
@@ -42,7 +43,7 @@ Dacă se oprește la jumătate, pornește din nou: continuă de unde a rămas.
 
 ## Linie de comandă, fără instalare
 
-Ai nevoie doar de [Python](https://www.python.org/downloads/) 3.11 sau mai nou. Nu se instalează niciun pachet.
+Ai nevoie doar de [Python](https://www.python.org/downloads/) 3.11 sau mai nou. Nu se instalează niciun pachet. ZIP-ul pentru Windows conține și `ingest.exe`, cu aceleași comenzi, fără Python: `.\ingest.exe list`.
 
 ```powershell
 git clone https://github.com/johhhnny-sins/sd-archive

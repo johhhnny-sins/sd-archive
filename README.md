@@ -8,7 +8,8 @@ The quick way to unload your SD cards after any photo or video shoot: events, co
 ✅ **Makes a second copy** on another drive at the same time<br>
 ✅ **Checks every file** with MD5, on both drives<br>
 ✅ **Organises the folders** by event and camera: photos, video, sound, drone<br>
-✅ **Tells you which card is safe to format**. It never deletes anything from a card
+✅ **Tells you which card is safe to format**. It never deletes anything from a card<br>
+✅ **Window or command line (CLI)**: the same engine, with `--json` for scripts
 
 > [!NOTE]
 > **Early version (0.1).** For your first events, check the copies yourself before you format a card.
@@ -53,7 +54,7 @@ With `--lang ro`, or RO in the window, the folder names are in Romanian.
 
 ## Command line, nothing to install
 
-You only need [Python](https://www.python.org/downloads/) 3.11 or newer. There are no packages to install.
+You only need [Python](https://www.python.org/downloads/) 3.11 or newer. There are no packages to install. The Windows ZIP also contains `ingest.exe`, which takes the same commands without Python: `.\ingest.exe list`.
 
 ```powershell
 git clone https://github.com/johhhnny-sins/sd-archive
