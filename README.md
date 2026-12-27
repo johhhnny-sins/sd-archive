@@ -1,13 +1,29 @@
-# Wedding Card Ingest
+# SD Archive for Photo and Video Shoots
 
 **English** · [Română](README.ro.md)
 
-Copies all your memory cards to two places at once, checks every file and sorts everything by camera. Then it tells you which cards are safe to format. It runs on your own PC and uploads nothing.
+The quick way to unload your SD cards after any photo or video shoot: events, corporate, weddings, christenings, studio. Free, runs on your own PC and uploads nothing.
+
+✅ **Unloads your cards**, all at once or one by one<br>
+✅ **Makes a second copy** on another drive at the same time<br>
+✅ **Checks every file** with MD5, on both drives<br>
+✅ **Organises the folders** by event and camera: photos, video, sound, drone<br>
+✅ **Tells you which card is safe to format**. It never deletes anything from a card
 
 > [!NOTE]
 > **Early version (0.1).** For your first events, check the copies yourself before you format a card.
 
 ![The window after three cards](images/window.png)
+
+## Part of a workflow
+
+| Step | Tool |
+|---|---|
+| **1. Unload, back up, organise** | **SD Archive** (this one) |
+| **2. Edit about 50 photos** | You, in Lightroom Classic |
+| **3. Exposure and white balance on the rest** | [Wedding Auto Exposure](https://github.com/johhhnny-sins/lightroom-wedding-auto-exposure), also free |
+
+When the copy is done, SD Archive gives you the commands for step 3 with the right folder filled in.
 
 ## Use
 
@@ -40,8 +56,8 @@ With `--lang ro`, or RO in the window, the folder names are in Romanian.
 You only need [Python](https://www.python.org/downloads/) 3.11 or newer. There are no packages to install.
 
 ```powershell
-git clone https://github.com/johhhnny-sins/wedding-card-ingest
-cd wedding-card-ingest
+git clone https://github.com/johhhnny-sins/sd-archive
+cd sd-archive
 py ingest.py                 # opens the window
 py ingest.py list
 py ingest.py copy --all --event "Ana & Mihai" --date 2026-06-14 --to D:\Weddings --backup E:\Backup --dry-run
@@ -62,10 +78,6 @@ py ingest.py verify "D:\Weddings\Ana & Mihai"
 - It warns you when a camera clock looks wrong by hours or days. It cannot detect a difference of a few minutes.
 - Small files the camera makes for itself (`.DAT`, `.THM`, `.LRV`, `.BIM` and similar) are counted, but not copied.
 
-## Then: exposure and white balance
-
-[Wedding Auto Exposure](https://github.com/johhhnny-sins/lightroom-wedding-auto-exposure) learns from about 50 photos you edited and does the rest. After copying, you get the commands with the right folder.
-
 ## What has been tested
 
 | | |
@@ -77,7 +89,7 @@ py ingest.py verify "D:\Weddings\Ana & Mihai"
 
 ## Alternatives
 
-[Ingesto](https://github.com/noar-justedit/ingesto) and [Stow](https://www.lumirastudio.com/stow/) are free and made for video crews. Choose them if you need MHL lists or PDF reports. This one is made for weddings and christenings.
+[Ingesto](https://github.com/noar-justedit/ingesto) and [Stow](https://www.lumirastudio.com/stow/) are free and made for video crews. Choose them if you need MHL lists or PDF reports. This one is made for photographers and small teams who want a simple window and ready-made folders.
 
 ## License
 

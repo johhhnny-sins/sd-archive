@@ -1,13 +1,29 @@
-# Wedding Card Ingest
+# SD Archive pentru ședințe foto și video
 
 [English](README.md) · **Română**
 
-Copiază toate cardurile de memorie în două locuri deodată, verifică fiecare fișier și le aranjează pe aparate. Apoi îți spune ce carduri poți formata. Rulează pe PC-ul tău și nu încarcă nimic pe internet.
+Descarci rapid cardurile SD după orice ședință foto sau video: evenimente, corporate, nunți, botezuri, studio. Gratuit, rulează pe PC-ul tău și nu încarcă nimic pe internet.
+
+✅ **Descarcă toate cardurile**, odată sau pe rând<br>
+✅ **Face a doua copie** pe alt disc, în același timp<br>
+✅ **Verifică fiecare fișier** cu MD5, pe ambele discuri<br>
+✅ **Aranjează folderele** pe eveniment și aparat: poze, video, sunet, dronă<br>
+✅ **Îți spune ce card poți formata**. Nu șterge niciodată nimic de pe card
 
 > [!NOTE]
 > **Versiune de început (0.1).** La primele evenimente, verifică și tu copiile înainte să formatezi un card.
 
 ![Fereastra după trei carduri](images/window.ro.png)
+
+## Parte dintr-un flux de lucru
+
+| Pas | Unealtă |
+|---|---|
+| **1. Descarci, faci backup, aranjezi** | **SD Archive** (aceasta) |
+| **2. Editezi vreo 50 de poze** | Tu, în Lightroom Classic |
+| **3. Expunere și temperatură pe rest** | [Wedding Auto Exposure](https://github.com/johhhnny-sins/lightroom-wedding-auto-exposure), tot gratuit |
+
+După copiere, SD Archive îți dă comenzile pentru pasul 3, cu folderul completat.
 
 ## Folosire
 
@@ -29,8 +45,8 @@ Dacă se oprește la jumătate, pornește din nou: continuă de unde a rămas.
 Ai nevoie doar de [Python](https://www.python.org/downloads/) 3.11 sau mai nou. Nu se instalează niciun pachet.
 
 ```powershell
-git clone https://github.com/johhhnny-sins/wedding-card-ingest
-cd wedding-card-ingest
+git clone https://github.com/johhhnny-sins/sd-archive
+cd sd-archive
 py ingest.py                 # deschide fereastra
 py ingest.py list
 py ingest.py copy --all --event "Ana & Mihai" --date 2026-06-14 --to D:\Nunti --backup E:\Backup --lang ro --dry-run
@@ -51,10 +67,6 @@ py ingest.py verify "D:\Nunti\Ana & Mihai"
 - Te avertizează când ceasul unui aparat pare greșit cu ore sau zile. O diferență de câteva minute nu se poate detecta.
 - Fișierele mici pe care aparatul le face pentru el (`.DAT`, `.THM`, `.LRV`, `.BIM` și altele) sunt numărate, dar nu copiate.
 
-## Apoi: expunere și temperatură
-
-[Wedding Auto Exposure](https://github.com/johhhnny-sins/lightroom-wedding-auto-exposure) învață din vreo 50 de poze editate de tine și le face pe rest. După copiere primești comenzile cu folderul completat.
-
 ## Ce s-a testat
 
 | | |
@@ -66,7 +78,7 @@ py ingest.py verify "D:\Nunti\Ana & Mihai"
 
 ## Alternative
 
-[Ingesto](https://github.com/noar-justedit/ingesto) și [Stow](https://www.lumirastudio.com/stow/) sunt gratuite și făcute pentru echipe video. Alege-le dacă ai nevoie de liste MHL sau rapoarte PDF. Aceasta e făcută pentru nunți și botezuri.
+[Ingesto](https://github.com/noar-justedit/ingesto) și [Stow](https://www.lumirastudio.com/stow/) sunt gratuite și făcute pentru echipe video. Alege-le dacă ai nevoie de liste MHL sau rapoarte PDF. Aceasta e făcută pentru fotografi și echipe mici care vor o fereastră simplă și foldere gata făcute.
 
 ## Licență
 

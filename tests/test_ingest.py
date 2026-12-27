@@ -54,7 +54,7 @@ class Test(unittest.TestCase):
         self.a, self.b, self.to, self.bk = (os.path.join(self.t, x) for x in ("a", "b", "to", "bk"))
         for d in (self.a, self.b, self.to, self.bk):
             os.mkdir(d)
-        e = mock.patch.dict(os.environ, WEDDING_CARD_INGEST_HOME=os.path.join(self.t, "home"))
+        e = mock.patch.dict(os.environ, SD_ARCHIVE_HOME=os.path.join(self.t, "home"))
         e.start()
         self.addCleanup(e.stop)
 

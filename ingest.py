@@ -1,4 +1,4 @@
-"""Wedding Card Ingest: copies memory cards to two places, verifies every file, sorts it by camera.
+"""SD Archive: copies memory cards to two places, verifies every file, sorts it by camera.
 
 Needs only Python 3.11 or newer. It never writes to a card, never deletes from it and never overwrites a file.
 """
@@ -563,7 +563,7 @@ def verify(event, progress=lambda n, total, name: None):
 # ---------- settings ----------
 
 def settings_path():
-    base = os.environ.get("WEDDING_CARD_INGEST_HOME") or os.path.join(os.environ.get("APPDATA") or os.path.expanduser("~/.config"), "WeddingCardIngest")
+    base = os.environ.get("SD_ARCHIVE_HOME") or os.path.join(os.environ.get("APPDATA") or os.path.expanduser("~/.config"), "SDArchive")
     return os.path.join(base, "settings.json")
 
 

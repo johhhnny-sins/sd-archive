@@ -4,12 +4,12 @@ from tkinter import filedialog, messagebox, ttk
 import ingest
 
 UI = {
-    "en": dict(title="Wedding Card Ingest", cards="Memory cards", hint="Insert the cards, all at once or one by one. They appear here.", event="Event name", date="Date",
+    "en": dict(title="SD Archive", cards="Memory cards", hint="Insert the cards, all at once or one by one. They appear here.", event="Event name", date="Date",
                date_hint="YYYY-MM-DD, until 06:00 the next morning. Empty = everything on the card", to="Copy to", backup="Second copy", choose="Choose...", start="Copy and verify", stop="Stop",
                card="Card", camera="Camera", files="Files", size="Size", place="Folder", state="Status", ready="ready", reading="reading...", working="copying...", bad_date="Write the date as 2026-06-14.",
                none="Insert a memory card first.", confirm="Start copying?", change="Select a card, then choose its folder:", left="{t} left",
                quit="Copying is not finished. Stop it and close?", details="Details", next="After you edit about 50 photos, Wedding Auto Exposure can do the rest:", add="Add folder..."),
-    "ro": dict(title="Wedding Card Ingest", cards="Carduri de memorie", hint="Bagă toate cardurile odată sau pe rând. Apar aici.", event="Numele evenimentului", date="Data",
+    "ro": dict(title="SD Archive", cards="Carduri de memorie", hint="Bagă toate cardurile odată sau pe rând. Apar aici.", event="Numele evenimentului", date="Data",
                date_hint="AAAA-LL-ZZ, până la 06:00 dimineața următoare. Gol = tot ce e pe card", to="Copiază în", backup="A doua copie", choose="Alege...", start="Copiază și verifică", stop="Oprește",
                card="Card", camera="Aparat", files="Fișiere", size="Mărime", place="Folder", state="Stare", ready="pregătit", reading="citesc...", working="copiez...", bad_date="Scrie data ca 2026-06-14.",
                none="Bagă întâi un card de memorie.", confirm="Pornesc copierea?", change="Selectează un card, apoi alege folderul lui:", left="încă {t}",
