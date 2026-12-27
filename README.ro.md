@@ -11,6 +11,12 @@ Descarci rapid cardurile SD după orice ședință foto sau video: evenimente, c
 ✅ **Îți spune ce card poți formata**. Nu șterge niciodată nimic de pe card<br>
 ✅ **Fereastră sau linie de comandă (CLI)**: același motor, cu `--json` pentru scripturi
 
+<p align="center">
+<a href="../../releases/latest/download/SDArchive.zip"><img src="https://img.shields.io/badge/Descarc%C4%83_pentru_Windows_%28ZIP%29-9A6420?style=for-the-badge&logo=windows&logoColor=white" alt="Descarcă pentru Windows (ZIP)" height="46"></a>
+&nbsp;
+<a href="https://ko-fi.com/johhhnnysins"><img src="https://img.shields.io/badge/Ofer%C4%83--mi_o_cafea-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Oferă-mi o cafea" height="46"></a>
+</p>
+
 > [!NOTE]
 > **Versiune de început (0.1).** La primele evenimente, verifică și tu copiile înainte să formatezi un card.
 
@@ -32,6 +38,8 @@ După copiere, SD Archive îți dă comenzile pentru pasul 3, cu folderul comple
 2. Scrie numele evenimentului și data, apoi alege două foldere de pe **discuri diferite**.
 3. Verifică folderul ales pentru fiecare card: `CAM1`, `CAM2`, `RECORDER` sau `DRONE`. Ține minte aparatele după serie.
 4. Apasă **Copiază și verifică**.
+
+Din ZIP: extrage tot, apoi deschide `SDArchive.exe`. Nu e semnat, deci Windows poate afișa un avertisment.
 
 | Rezultat | Ce înseamnă |
 |---|---|

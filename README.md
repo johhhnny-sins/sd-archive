@@ -11,6 +11,12 @@ The quick way to unload your SD cards after any photo or video shoot: events, co
 ✅ **Tells you which card is safe to format**. It never deletes anything from a card<br>
 ✅ **Window or command line (CLI)**: the same engine, with `--json` for scripts
 
+<p align="center">
+<a href="../../releases/latest/download/SDArchive.zip"><img src="https://img.shields.io/badge/Download_for_Windows_%28ZIP%29-9A6420?style=for-the-badge&logo=windows&logoColor=white" alt="Download for Windows (ZIP)" height="46"></a>
+&nbsp;
+<a href="https://ko-fi.com/johhhnnysins"><img src="https://img.shields.io/badge/Buy_me_a_coffee-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Buy me a coffee" height="46"></a>
+</p>
+
 > [!NOTE]
 > **Early version (0.1).** For your first events, check the copies yourself before you format a card.
 
@@ -32,6 +38,8 @@ When the copy is done, SD Archive gives you the commands for step 3 with the rig
 2. Write the event name and the date, then choose two folders on **different drives**.
 3. Check the folder chosen for each card: `CAM1`, `CAM2`, `RECORDER` or `DRONE`. It remembers your cameras by serial number.
 4. Press **Copy and verify**.
+
+From the ZIP: extract all of it, then open `SDArchive.exe`. It is not signed, so Windows may show a warning.
 
 | Result | Meaning |
 |---|---|
