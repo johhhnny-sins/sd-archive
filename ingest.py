@@ -189,8 +189,8 @@ def find_cards(not_on=()):
             names = {n.lower() for n in os.listdir(root)}
         except OSError:
             continue
-        # USB readers sometimes show up as fixed drives, so a DCIM folder is enough
-        if "dcim" in names or "private" in names or (kind == 2 and _has_audio(root)):
+        # USB readers sometimes show up as fixed drives, so a DCIM folder is enough. "Private" alone can be anyone's folder
+        if "dcim" in names or kind == 2 and ("private" in names or _has_audio(root)):
             found.append(root)
     return found
 
@@ -215,7 +215,9 @@ def _label(root):
 
 
 def card_key(root):
-    return os.path.normcase(os.path.abspath(root)), os.stat(root).st_dev
+    """Which card, with what on it: a card that comes back with new photos must be read again and lose its old verdict."""
+    used = shutil.disk_usage(root).used if os.path.ismount(root) else 0      # a plain folder shares its drive with other files
+    return os.path.normcase(os.path.abspath(root)), os.stat(root).st_dev, used
 
 
 def scan(root):

@@ -195,6 +195,24 @@ class Test(unittest.TestCase):
             p = put(self.a, "f", os.urandom(n))
             self.assertEqual(ingest.disk_md5(p)[0], hashlib.md5(open(p, "rb").read()).hexdigest())
 
+    def test_card_with_new_photos_is_a_new_card(self):
+        """Taken out after a green verdict, used again, put back: the old verdict must not stay."""
+        disk = lambda used: mock.patch("shutil.disk_usage", return_value=mock.Mock(used=used))
+        with mock.patch("os.path.ismount", return_value=True):
+            with disk(100):
+                before = ingest.card_key(self.a)
+                self.assertEqual(before, ingest.scan(self.a).key)
+            with disk(200):
+                self.assertNotEqual(before, ingest.card_key(self.a))
+
+    @unittest.skipUnless(ingest.WIN, "Windows drive letters")
+    def test_private_folder_on_a_fixed_drive_is_not_a_card(self):
+        k = mock.Mock(**{"GetLogicalDrives.return_value": 0b11 << 23})      # X: and Y:
+        for kind, names, found in ((3, ["Private"], []), (3, ["DCIM"], ["X:\\", "Y:\\"]), (2, ["PRIVATE"], ["X:\\", "Y:\\"])):
+            k.GetDriveTypeW.return_value = kind
+            with mock.patch("ctypes.windll", mock.Mock(kernel32=k)), mock.patch("os.listdir", return_value=names):
+                self.assertEqual(ingest.find_cards(), found)
+
     def test_command_line(self):
         put(self.a, "DCIM/1/A.NEF", raw("CAMERA X", "10001"))
         base = ["copy", "--card", self.a, "--event", "Ana & Mihai", "--to", self.to, "--backup", self.bk, "--lang", "en", "--json"]
