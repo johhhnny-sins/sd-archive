@@ -143,4 +143,4 @@ Open an [issue](../../issues) with your camera model, the file types on the card
 
 [PolyForm Noncommercial 1.0.0](LICENSE). Free, including for your own paid photo and video work. To sell it, offer it as a service or build it into a commercial product, ask first in an [issue](../../issues). Independent project, not affiliated with the camera or software brands named here.
 
-The banner uses a photo from [Pixabay](https://pixabay.com/photos/map-memory-card-technology-1189403/), which stays under the [Pixabay Content License](https://pixabay.com/service/license-summary/).
+The banner uses two photos from Pixabay ([main photo](https://pixabay.com/photos/map-memory-card-technology-1189403/), [thumbs-up](https://pixabay.com/photos/hand-finger-like-arm-thumbs-up-5983039/)), which stay under the [Pixabay Content License](https://pixabay.com/service/license-summary/).

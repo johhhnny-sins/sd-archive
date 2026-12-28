@@ -154,6 +154,6 @@ py ingest.py verify "D:\Weddings\Ana & Mihai"
 
 رخصة [PolyForm Noncommercial 1.0.0](LICENSE). مجاني، حتى في أعمال التصوير والفيديو المدفوعة التي تنفّذها بنفسك. إذا أردت بيعه أو تقديمه كخدمة أو دمجه في منتج تجاري، فاسأل أولًا عبر [issue](../../issues). مشروع مستقل لا علاقة له بعلامات الكاميرات أو البرامج المذكورة هنا.
 
-صورة اللافتة من [Pixabay](https://pixabay.com/photos/map-memory-card-technology-1189403/)، وتبقى خاضعة لـ[رخصة محتوى Pixabay](https://pixabay.com/service/license-summary/).
+صورتا اللافتة ([الصورة الرئيسية](https://pixabay.com/photos/map-memory-card-technology-1189403/) و[يد بإبهام مرفوع](https://pixabay.com/photos/hand-finger-like-arm-thumbs-up-5983039/)) من Pixabay، وتبقيان خاضعتين لـ[رخصة محتوى Pixabay](https://pixabay.com/service/license-summary/).
 
 </div>

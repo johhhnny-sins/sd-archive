@@ -145,4 +145,4 @@ py ingest.py verify "D:\Weddings\Ana & Mihai"
 
 [PolyForm Noncommercial 1.0.0](LICENSE)。ご自身が有償で請け負う写真や動画の仕事も含め、無料で使えます。販売、サービスとしての提供、商用製品への組み込みを希望する場合は、事前に [issue](../../issues) でお問い合わせください。本プロジェクトは独立したもので、ここに挙げたカメラやソフトウェアのブランドとは関係ありません。
 
-バナーの写真は [Pixabay](https://pixabay.com/photos/map-memory-card-technology-1189403/) のもので、[Pixabay コンテンツライセンス](https://pixabay.com/service/license-summary/)が適用されます。
+バナーの写真 2 点（[メイン写真](https://pixabay.com/photos/map-memory-card-technology-1189403/)、[親指を立てた手](https://pixabay.com/photos/hand-finger-like-arm-thumbs-up-5983039/)）は Pixabay のもので、[Pixabay コンテンツライセンス](https://pixabay.com/service/license-summary/)が適用されます。

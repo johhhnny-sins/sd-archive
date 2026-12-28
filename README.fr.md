@@ -145,4 +145,4 @@ Ouvrez une [issue](../../issues) en indiquant votre boîtier, les types de fichi
 
 [PolyForm Noncommercial 1.0.0](LICENSE). Gratuit, y compris pour vos propres prestations photo et vidéo rémunérées. Pour le vendre, le proposer comme service ou l’intégrer à un produit commercial, demandez d’abord dans une [issue](../../issues). Projet indépendant, sans lien avec les marques d’appareils ou de logiciels citées ici.
 
-La bannière utilise une photo de [Pixabay](https://pixabay.com/photos/map-memory-card-technology-1189403/), qui reste soumise à la [licence de contenu Pixabay](https://pixabay.com/service/license-summary/).
+La bannière utilise deux photos de Pixabay ([photo principale](https://pixabay.com/photos/map-memory-card-technology-1189403/), [pouce levé](https://pixabay.com/photos/hand-finger-like-arm-thumbs-up-5983039/)), qui restent soumises à la [licence de contenu Pixabay](https://pixabay.com/service/license-summary/).

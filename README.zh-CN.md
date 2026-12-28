@@ -145,4 +145,4 @@ py ingest.py verify "D:\Weddings\Ana & Mihai"
 
 [PolyForm Noncommercial 1.0.0](LICENSE)。可免费使用，包括用于你自己的收费摄影和视频工作。如果要出售、作为服务提供或集成到商业产品中，请先通过 [issue](../../issues) 联系。本项目为独立项目，与文中提到的相机和软件品牌无关。
 
-横幅中的照片来自 [Pixabay](https://pixabay.com/photos/map-memory-card-technology-1189403/)，仍适用 [Pixabay 内容许可](https://pixabay.com/service/license-summary/)。
+横幅中的两张照片来自 Pixabay（[主图](https://pixabay.com/photos/map-memory-card-technology-1189403/)、[竖起大拇指的手](https://pixabay.com/photos/hand-finger-like-arm-thumbs-up-5983039/)），仍适用 [Pixabay 内容许可](https://pixabay.com/service/license-summary/)。

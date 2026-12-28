@@ -145,4 +145,4 @@ Abre un [issue](../../issues) con el modelo de tu cámara, los tipos de archivo 
 
 [PolyForm Noncommercial 1.0.0](LICENSE). Gratis, también para tus propios trabajos de foto y vídeo pagados. Si quieres venderlo, ofrecerlo como servicio o incluirlo en un producto comercial, pregunta antes en un [issue](../../issues). Proyecto independiente, sin relación con las marcas de cámaras o programas mencionadas aquí.
 
-El banner usa una foto de [Pixabay](https://pixabay.com/photos/map-memory-card-technology-1189403/), que sigue sujeta a la [licencia de contenido de Pixabay](https://pixabay.com/service/license-summary/).
+El banner usa dos fotos de Pixabay ([foto principal](https://pixabay.com/photos/map-memory-card-technology-1189403/), [pulgar hacia arriba](https://pixabay.com/photos/hand-finger-like-arm-thumbs-up-5983039/)), que siguen sujetas a la [licencia de contenido de Pixabay](https://pixabay.com/service/license-summary/).
