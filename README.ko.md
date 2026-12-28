@@ -141,6 +141,8 @@ py ingest.py verify "D:\Weddings\Ana & Mihai"
 
 카메라 모델, 카드에 있는 파일 형식, Windows 버전, 표시된 결과를 [issue](../../issues)로 알려 주세요. 고객 사진이나 카메라 일련번호가 들어 있는 `settings.json`은 올리지 마세요.
 
+질문이나 아이디어는 [Discussions](../../discussions)에 남겨 주세요.
+
 ## 라이선스
 
 [PolyForm Noncommercial 1.0.0](LICENSE). 직접 맡은 유료 사진·영상 작업을 포함해 무료로 쓸 수 있습니다. 판매하거나 서비스로 제공하거나 상용 제품에 넣으려면 먼저 [issue](../../issues)로 문의하세요. 독립 프로젝트이며 여기에 언급된 카메라 및 소프트웨어 브랜드와 관련이 없습니다.

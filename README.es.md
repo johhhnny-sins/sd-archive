@@ -141,6 +141,8 @@ Al terminar la copia, SD Archive te da los comandos del paso 3 con la carpeta co
 
 Abre un [issue](../../issues) con el modelo de tu cámara, los tipos de archivo de la tarjeta, tu versión de Windows y el resultado que obtuviste. No publiques fotos de clientes ni `settings.json`, que contiene los números de serie de tus cámaras.
 
+¿Tienes una pregunta o una idea? Escríbela en [Discussions](../../discussions).
+
 ## Licencia
 
 [PolyForm Noncommercial 1.0.0](LICENSE). Gratis, también para tus propios trabajos de foto y vídeo pagados. Si quieres venderlo, ofrecerlo como servicio o incluirlo en un producto comercial, pregunta antes en un [issue](../../issues). Proyecto independiente, sin relación con las marcas de cámaras o programas mencionadas aquí.

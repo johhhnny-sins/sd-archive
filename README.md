@@ -139,6 +139,8 @@ When the copy is done, SD Archive gives you the commands for step 3 with the rig
 
 Open an [issue](../../issues) with your camera model, the file types on the card, your Windows version and the result you got. Please do not post clients’ photos or `settings.json`, which contains your cameras’ serial numbers.
 
+Questions or ideas? Ask in [Discussions](../../discussions).
+
 ## License
 
 [PolyForm Noncommercial 1.0.0](LICENSE). Free, including for your own paid photo and video work. To sell it, offer it as a service or build it into a commercial product, ask first in an [issue](../../issues). Independent project, not affiliated with the camera or software brands named here.

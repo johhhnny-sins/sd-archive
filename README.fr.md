@@ -141,6 +141,8 @@ Une fois la copie terminée, SD Archive vous donne les commandes de l’étape 3
 
 Ouvrez une [issue](../../issues) en indiquant votre boîtier, les types de fichiers présents sur la carte, votre version de Windows et le résultat obtenu. Merci de ne pas publier de photos de clients ni `settings.json`, qui contient les numéros de série de vos boîtiers.
 
+Une question ou une idée ? Écrivez dans [Discussions](../../discussions).
+
 ## Licence
 
 [PolyForm Noncommercial 1.0.0](LICENSE). Gratuit, y compris pour vos propres prestations photo et vidéo rémunérées. Pour le vendre, le proposer comme service ou l’intégrer à un produit commercial, demandez d’abord dans une [issue](../../issues). Projet indépendant, sans lien avec les marques d’appareils ou de logiciels citées ici.

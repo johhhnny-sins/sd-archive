@@ -139,6 +139,8 @@ După copiere, SD Archive îți dă comenzile pentru pasul 3, cu folderul comple
 
 Deschide un [issue](../../issues) cu modelul aparatului, tipurile de fișiere de pe card, versiunea de Windows și rezultatul primit. Te rog să nu publici pozele clienților sau `settings.json`, care conține seriile aparatelor tale.
 
+Ai o întrebare sau o idee? Scrie în [Discussions](../../discussions).
+
 ## Licență
 
 [PolyForm Noncommercial 1.0.0](LICENSE). Gratuit, inclusiv pentru ședințele tale foto și video plătite. Dacă vrei să îl vinzi, să îl oferi ca serviciu sau să îl incluzi într-un produs comercial, anunță întâi printr-un [issue](../../issues). Proiect independent, fără legătură cu mărcile de aparate sau programe numite aici.

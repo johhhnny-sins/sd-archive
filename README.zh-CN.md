@@ -141,6 +141,8 @@ py ingest.py verify "D:\Weddings\Ana & Mihai"
 
 请提交 [issue](../../issues)，写明相机型号、卡上的文件类型、Windows 版本和得到的结果。请不要发布客户的照片，也不要发布 `settings.json`，其中包含你相机的序列号。
 
+有问题或想法？欢迎到 [Discussions](../../discussions) 交流。
+
 ## 许可证
 
 [PolyForm Noncommercial 1.0.0](LICENSE)。可免费使用，包括用于你自己的收费摄影和视频工作。如果要出售、作为服务提供或集成到商业产品中，请先通过 [issue](../../issues) 联系。本项目为独立项目，与文中提到的相机和软件品牌无关。
