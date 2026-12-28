@@ -9,7 +9,7 @@ SD Archive는 사진가와 영상 팀을 위한 무료 Windows 도구입니다. 
 <p align="center">
 <a href="../../releases/latest/download/SDArchive.zip"><img src="https://img.shields.io/badge/Windows%EC%9A%A9_%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C_%28ZIP%29-9A6420?style=for-the-badge&logo=windows&logoColor=white" alt="Windows용 다운로드 (ZIP)" height="46"></a>
 &nbsp;
-<a href="https://ko-fi.com/johhhnnysins"><img src="https://img.shields.io/badge/%EC%BB%A4%ED%94%BC_%ED%95%9C_%EC%9E%94_%EC%82%AC_%EC%A3%BC%EA%B8%B0-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="커피 한 잔 사 주기" height="46"></a>
+<a href="https://buy.stripe.com/5kQ8wQ01hbys7MVbGQ5wI01"><img src="https://img.shields.io/badge/%ED%8C%81_%EB%B3%B4%EB%82%B4%EA%B8%B0-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="팁 보내기" height="46"></a>
 </p>
 
 > [!NOTE]

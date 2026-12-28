@@ -9,7 +9,7 @@ SD Archive 是一款面向摄影师和视频团队的免费 Windows 工具。它
 <p align="center">
 <a href="../../releases/latest/download/SDArchive.zip"><img src="https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD_Windows_%E7%89%88_%28ZIP%29-9A6420?style=for-the-badge&logo=windows&logoColor=white" alt="下载 Windows 版 (ZIP)" height="46"></a>
 &nbsp;
-<a href="https://ko-fi.com/johhhnnysins"><img src="https://img.shields.io/badge/%E8%AF%B7%E6%88%91%E5%96%9D%E6%9D%AF%E5%92%96%E5%95%A1-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="请我喝杯咖啡" height="46"></a>
+<a href="https://buy.stripe.com/5kQ8wQ01hbys7MVbGQ5wI01"><img src="https://img.shields.io/badge/%E6%89%93%E8%B5%8F%E6%94%AF%E6%8C%81-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="打赏支持" height="46"></a>
 </p>
 
 > [!NOTE]

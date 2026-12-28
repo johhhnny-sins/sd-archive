@@ -9,7 +9,7 @@ SD Archive は、フォトグラファーと映像チームのための無料の
 <p align="center">
 <a href="../../releases/latest/download/SDArchive.zip"><img src="https://img.shields.io/badge/Windows_%E7%89%88%E3%82%92%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89_%28ZIP%29-9A6420?style=for-the-badge&logo=windows&logoColor=white" alt="Windows 版をダウンロード (ZIP)" height="46"></a>
 &nbsp;
-<a href="https://ko-fi.com/johhhnnysins"><img src="https://img.shields.io/badge/%E3%82%B3%E3%83%BC%E3%83%92%E3%83%BC%E3%82%92%E3%81%8A%E3%81%94%E3%82%8B-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="コーヒーをおごる" height="46"></a>
+<a href="https://buy.stripe.com/5kQ8wQ01hbys7MVbGQ5wI01"><img src="https://img.shields.io/badge/%E3%83%81%E3%83%83%E3%83%97%E3%82%92%E9%80%81%E3%82%8B-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="チップを送る" height="46"></a>
 </p>
 
 > [!NOTE]

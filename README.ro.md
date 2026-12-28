@@ -9,7 +9,7 @@ SD Archive e un program gratuit de Windows pentru fotografi și videografi. Copi
 <p align="center">
 <a href="../../releases/latest/download/SDArchive.zip"><img src="https://img.shields.io/badge/Descarc%C4%83_pentru_Windows_%28ZIP%29-9A6420?style=for-the-badge&logo=windows&logoColor=white" alt="Descarcă pentru Windows (ZIP)" height="46"></a>
 &nbsp;
-<a href="https://ko-fi.com/johhhnnysins"><img src="https://img.shields.io/badge/Ofer%C4%83--mi_o_cafea-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Oferă-mi o cafea" height="46"></a>
+<a href="https://buy.stripe.com/5kQ8wQ01hbys7MVbGQ5wI01"><img src="https://img.shields.io/badge/Las%C4%83_un_bac%C8%99i%C8%99-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="Lasă un bacșiș" height="46"></a>
 </p>
 
 > [!NOTE]

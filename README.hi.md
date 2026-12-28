@@ -9,7 +9,7 @@ SD Archive फ़ोटोग्राफ़रों और वीडियो 
 <p align="center">
 <a href="../../releases/latest/download/SDArchive.zip"><img src="https://img.shields.io/badge/Windows_%E0%A4%95%E0%A5%87_%E0%A4%B2%E0%A4%BF%E0%A4%8F_%E0%A4%A1%E0%A4%BE%E0%A4%89%E0%A4%A8%E0%A4%B2%E0%A5%8B%E0%A4%A1_%E0%A4%95%E0%A4%B0%E0%A5%87%E0%A4%82_%28ZIP%29-9A6420?style=for-the-badge&logo=windows&logoColor=white" alt="Windows के लिए डाउनलोड करें (ZIP)" height="46"></a>
 &nbsp;
-<a href="https://ko-fi.com/johhhnnysins"><img src="https://img.shields.io/badge/%E0%A4%AE%E0%A5%81%E0%A4%9D%E0%A5%87_%E0%A4%95%E0%A5%89%E0%A4%AB%E0%A4%BC%E0%A5%80_%E0%A4%AA%E0%A4%BF%E0%A4%B2%E0%A4%BE%E0%A4%8F%E0%A4%81-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="मुझे कॉफ़ी पिलाएँ" height="46"></a>
+<a href="https://buy.stripe.com/5kQ8wQ01hbys7MVbGQ5wI01"><img src="https://img.shields.io/badge/%E0%A4%9F%E0%A4%BF%E0%A4%AA_%E0%A4%A6%E0%A5%87%E0%A4%95%E0%A4%B0_%E0%A4%B8%E0%A4%B9%E0%A4%AF%E0%A5%8B%E0%A4%97_%E0%A4%95%E0%A4%B0%E0%A5%87%E0%A4%82-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="टिप देकर सहयोग करें" height="46"></a>
 </p>
 
 > [!NOTE]

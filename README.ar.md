@@ -11,7 +11,7 @@
 <p align="center">
 <a href="../../releases/latest/download/SDArchive.zip"><img src="https://img.shields.io/badge/%D8%AA%D9%86%D8%B2%D9%8A%D9%84_%D9%84%D9%86%D8%B8%D8%A7%D9%85_Windows_%28ZIP%29-9A6420?style=for-the-badge&logo=windows&logoColor=white" alt="تنزيل لنظام Windows (ZIP)" height="46"></a>
 &nbsp;
-<a href="https://ko-fi.com/johhhnnysins"><img src="https://img.shields.io/badge/%D8%A7%D8%AF%D8%B9%D9%8F%D9%86%D9%8A_%D8%A5%D9%84%D9%89_%D9%82%D9%87%D9%88%D8%A9-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="ادعُني إلى قهوة" height="46"></a>
+<a href="https://buy.stripe.com/5kQ8wQ01hbys7MVbGQ5wI01"><img src="https://img.shields.io/badge/%D8%A7%D8%AA%D8%B1%D9%83_%D8%A5%D9%83%D8%B1%D8%A7%D9%85%D9%8A%D8%A9-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="اترك إكرامية" height="46"></a>
 </p>
 
 > **إصدار مبكر (0.1).** في المرات الأولى، افحص النسخ بنفسك أيضًا قبل تهيئة أي بطاقة.
