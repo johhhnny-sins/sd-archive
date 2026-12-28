@@ -1,15 +1,10 @@
-# SD Archive pentru ședințe foto și video
+# SD Archive: backup verificat pentru carduri SD, după ședințe foto și video
 
-[English](README.md) · **Română**
+![Un card de memorie copiat pe două discuri, cu ambele copii verificate](images/banner.png)
 
-Descarci rapid cardurile SD după orice ședință foto sau video: evenimente, corporate, nunți, botezuri, studio. Gratuit, rulează pe PC-ul tău și nu încarcă nimic pe internet.
+[English](README.md) · [中文](README.zh-CN.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية](README.ar.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · **Română**
 
-✅ **Descarcă toate cardurile**, odată sau pe rând<br>
-✅ **Face a doua copie** pe alt disc, în același timp<br>
-✅ **Verifică fiecare fișier** cu MD5, pe ambele discuri<br>
-✅ **Aranjează folderele** pe eveniment și aparat: poze, video, sunet, dronă<br>
-✅ **Îți spune ce card poți formata**. Nu șterge niciodată nimic de pe card<br>
-✅ **Fereastră sau linie de comandă (CLI)**: același motor, cu `--json` pentru scripturi
+SD Archive e un program gratuit de Windows pentru fotografi și videografi. Copiază cardurile SD pe două discuri deodată, verifică cu MD5 fiecare poză, filmare și sunet și îți spune ce card poți formata. Rulează pe PC-ul tău, nu încarcă nimic pe internet și **nu șterge niciodată nimic de pe card**.
 
 <p align="center">
 <a href="../../releases/latest/download/SDArchive.zip"><img src="https://img.shields.io/badge/Descarc%C4%83_pentru_Windows_%28ZIP%29-9A6420?style=for-the-badge&logo=windows&logoColor=white" alt="Descarcă pentru Windows (ZIP)" height="46"></a>
@@ -20,38 +15,74 @@ Descarci rapid cardurile SD după orice ședință foto sau video: evenimente, c
 > [!NOTE]
 > **Versiune de început (0.1).** La primele evenimente, verifică și tu copiile înainte să formatezi un card.
 
+✅ **Descarcă toate cardurile**, odată sau pe rând<br>
+✅ **Face a doua copie** pe alt disc, în același timp<br>
+✅ **Verifică ambele copii** cu MD5, recitite de pe disc<br>
+✅ **Aranjează folderele** pe eveniment și aparat: poze, video, sunet, dronă<br>
+✅ **Dă un rezultat clar** pentru fiecare card: verde, galben sau roșu<br>
+✅ **Fereastră sau linie de comandă (CLI)**: același motor, cu `--json` pentru scripturi
+
 ![Fereastra după trei carduri](images/window.ro.png)
 
-## Parte dintr-un flux de lucru
+## Ce s-a testat
 
-| Pas | Unealtă |
+| Ce | Stare |
 |---|---|
-| **1. Descarci, faci backup, aranjezi** | **SD Archive** (aceasta) |
-| **2. Editezi vreo 50 de poze** | Tu, în Lightroom Classic |
-| **3. Expunere și temperatură pe rest** | [Wedding Auto Exposure](https://github.com/johhhnny-sins/lightroom-wedding-auto-exposure), tot gratuit |
+| Copiere, verificare, oprire, reluare | Teste automate, plus 120 de NEF-uri reale și 3 filme de pe Nikon Z6 II și D750, comparate cu alt instrument MD5 |
+| Carduri reale în cititor | Testat de autor |
+| Canon, Sony, Fujifilm, DJI | **Încă netestat.** Aparatul nu e recunoscut din fișiere CR3 sau de pe carduri doar cu video: alegi tu folderul |
+| Mac și Linux | **Netestat** |
 
-După copiere, SD Archive îți dă comenzile pentru pasul 3, cu folderul completat.
+## Cerințe și dependențe
 
-## Folosire
+| Ce | Obligatoriu? | Detalii |
+|---|---|---|
+| Windows 10 sau 11, pe 64 de biți | Da | Testat pe Windows 11 |
+| Cititor de carduri | Da | Cardul trebuie să apară în Windows ca disc sau ca folder pe care îl poți adăuga |
+| Două discuri diferite, cu loc destul | Recomandat | Cu o singură copie, rezultatul rămâne galben |
+| Internet | Doar la descărcare | Nu se încarcă nimic |
+| [Python](https://www.python.org/downloads/) 3.11 sau mai nou | Doar ca să rulezi codul | ZIP-ul nu are nevoie de el. Nu se instalează niciun pachet Python. |
+| PyInstaller | Doar ca să construiești `.exe`-ul | Îl instalează `build.ps1` |
 
-1. Bagă toate cardurile odată sau pe rând.
-2. Scrie numele evenimentului și data, apoi alege două foldere de pe **discuri diferite**.
+## Pornire rapidă
+
+![Patru pași: bagi cardurile, alegi două discuri, copiezi, formatezi când e verde](images/steps.png)
+
+1. Extrage tot ZIP-ul, apoi deschide `SDArchive.exe`. Nu e semnat, deci Windows poate afișa un avertisment.
+2. Bagă cardurile. Scrie numele evenimentului și data, apoi alege două foldere de pe **discuri diferite**.
 3. Verifică folderul ales pentru fiecare card: `CAM1`, `CAM2`, `RECORDER` sau `DRONE`. Ține minte aparatele după serie.
 4. Apasă **Copiază și verifică**.
-
-Din ZIP: extrage tot, apoi deschide `SDArchive.exe`. Nu e semnat, deci Windows poate afișa un avertisment.
 
 | Rezultat | Ce înseamnă |
 |---|---|
 | **Verde** | Toate pozele, filmările și sunetele sunt verificate în ambele locuri. Poți formata cardul. |
-| **Galben** | Copiile sunt bune, dar a rămas ceva pe card sau lipsește al doilea disc. Îți spune ce. |
+| **Galben** | Copiile sunt bune, dar a rămas ceva pe card sau lipsește a doua copie pe alt disc. Îți spune ce. |
 | **Roșu** | Ceva nu a mers. Nu formata. |
 
 Dacă se oprește la jumătate, pornește din nou: continuă de unde a rămas.
 
-## Linie de comandă, fără instalare
+## Foldere
 
-Ai nevoie doar de [Python](https://www.python.org/downloads/) 3.11 sau mai nou. Nu se instalează niciun pachet. ZIP-ul pentru Windows conține și `ingest.exe`, cu aceleași comenzi, fără Python: `.\ingest.exe list`.
+```
+Ana & Mihai/
+  FOTO_RAW/CAM1/111NZ6_2/    FOTO_RAW/CAM2/    FOTO_DNG/
+  VIDEO/CAM1/                VIDEO/RECORDER/   DRONA/
+  FINAL/BESTOF, EDITED, REELS                  ALBUM/
+```
+
+Cu `--lang ro`, sau cu RO în fereastră, folderele au nume românești: `FOTO_RAW`, `DRONA`, `FOTO_DNG`.
+
+## Ce îți protejează pozele
+
+- Nu scrie pe card, nu șterge de pe el și nu îl formatează niciodată.
+- Nu suprascrie niciun fișier. Dacă există altul cu același nume, cel nou primește folderul lui sau cardul devine roșu.
+- După scriere, recitește ambele copii **de pe disc**, nu din memoria Windows, și compară MD5 cu cardul. Dacă un disc nu permite asta, îți spune.
+- Te avertizează când ceasul unui aparat pare greșit cu ore sau zile. O diferență de câteva minute nu se poate detecta.
+- Fișierele mici pe care aparatul le face pentru el (`.DAT`, `.THM`, `.LRV`, `.BIM` și altele) sunt numărate, dar nu copiate.
+
+## Linie de comandă
+
+Dacă ai [Python](https://www.python.org/downloads/) 3.11 sau mai nou, nu mai instalezi nimic. ZIP-ul pentru Windows conține și `ingest.exe`, cu aceleași comenzi, fără Python: `.\ingest.exe list`.
 
 ```powershell
 git clone https://github.com/johhhnny-sins/sd-archive
@@ -68,27 +99,46 @@ py ingest.py verify "D:\Nunti\Ana & Mihai"
 - `verify` verifică din nou un eveniment, și după luni, după lista `_checksums.md5`.
 - Coduri de ieșire: `0` verde, `1` roșu, `2` galben, `3` nu s-a făcut nimic.
 
-## Ce îți protejează pozele
+## Cu Claude Code, Codex sau alt AI din terminal
 
-- Nu scrie pe card, nu șterge de pe el și nu îl formatează niciodată.
-- Nu suprascrie niciun fișier. Dacă există altul cu același nume, cel nou primește folderul lui sau cardul devine roșu.
-- După scriere, recitește ambele copii **de pe disc**, nu din memoria Windows, și compară MD5 cu cardul.
-- Te avertizează când ceasul unui aparat pare greșit cu ore sau zile. O diferență de câteva minute nu se poate detecta.
-- Fișierele mici pe care aparatul le face pentru el (`.DAT`, `.THM`, `.LRV`, `.BIM` și altele) sunt numărate, dar nu copiate.
+[`AGENTS.md`](AGENTS.md) (în engleză) îi explică agentului cum copiază cardurile în siguranță. Codex îl citește singur, iar Claude Code îl încarcă prin `CLAUDE.md`. În orice alt program, cere-i întâi să citească `AGENTS.md`.
 
-## Ce s-a testat
+Pornește programul în folderul `sd-archive`, apoi lipește:
 
-| | |
+> Citește AGENTS.md. Cardurile mele sunt în cititor. Arată-mi ce e pe ele, fă o simulare pentru evenimentul „Ana & Mihai” pe D: și E: și întreabă-mă înainte să copiezi.
+
+## Parte dintr-un flux de lucru
+
+| Pas | Unealtă |
 |---|---|
-| Copiere, verificare, oprire, reluare | Teste automate, plus 120 de NEF-uri reale și 3 filme de pe Nikon Z6 II și D750, comparate cu alt instrument MD5 |
-| Carduri reale în cititor | Testat de autor |
-| Canon, Sony, Fujifilm, DJI | **Încă netestat.** Aparatul nu e recunoscut din fișiere CR3 sau de pe carduri doar cu video: alegi tu folderul |
-| Mac și Linux | **Netestat** |
+| **1. Descarci, faci backup, aranjezi** | **SD Archive** (aceasta) |
+| **2. Editezi vreo 50 de poze** | Tu, în Lightroom Classic |
+| **3. Expunere și temperatură pe rest** | [Wedding Auto Exposure](https://github.com/johhhnny-sins/lightroom-wedding-auto-exposure), tot gratuit |
+
+După copiere, SD Archive îți dă comenzile pentru pasul 3, cu folderul completat.
 
 ## Alternative
 
-[Ingesto](https://github.com/noar-justedit/ingesto) și [Stow](https://www.lumirastudio.com/stow/) sunt gratuite și făcute pentru echipe video. Alege-le dacă ai nevoie de liste MHL sau rapoarte PDF. Aceasta e făcută pentru fotografi și echipe mici care vor o fereastră simplă și foldere gata făcute.
+[Ingesto](https://github.com/noar-justedit/ingesto) și [Stow](https://www.lumirastudio.com/stow/) sunt gratuite și făcute pentru echipe video. Alege-le dacă ai nevoie de liste MHL sau rapoarte PDF. SD Archive e făcut pentru fotografi și echipe mici care vor o fereastră simplă și foldere gata făcute.
+
+## Întrebări frecvente
+
+**Îmi șterge sau îmi formatează cardurile?** Nu. Doar le citește. Formatezi tu cardul, în aparat, după ce vezi verde.
+
+**Îmi încarcă pozele undeva?** Nu. Totul rămâne pe PC-ul și pe discurile tale.
+
+**Merge și cu un singur disc?** Da, dar rezultatul rămâne galben, pentru că o singură copie nu e backup.
+
+**Nu îmi recunoaște aparatul. Ce fac?** Selectezi cardul și îi alegi folderul, de exemplu `CAM1`. Copierea și verificarea merg la fel.
+
+**Cardul nu apare în listă.** Verifică dacă Windows îl arată ca disc sau apasă **Adaugă folder...** și alege-l.
+
+**Windows spune că mi-a protejat PC-ul.** Programul nu e semnat. Poți citi întâi codul de aici, apoi alegi **Mai multe informații → Executare oricum**, sau rulezi `py ingest.py`.
+
+## Contribuie
+
+Deschide un [issue](../../issues) cu modelul aparatului, tipurile de fișiere de pe card, versiunea de Windows și rezultatul primit. Te rog să nu publici pozele clienților sau `settings.json`, care conține seriile aparatelor tale.
 
 ## Licență
 
-[PolyForm Noncommercial 1.0.0](LICENSE). Gratuit, inclusiv pentru ședințele tale foto și video plătite. Dacă vrei să îl vinzi, să îl oferi ca serviciu sau să îl incluzi într-un produs comercial, anunță întâi printr-un [issue](../../issues).
+[PolyForm Noncommercial 1.0.0](LICENSE). Gratuit, inclusiv pentru ședințele tale foto și video plătite. Dacă vrei să îl vinzi, să îl oferi ca serviciu sau să îl incluzi într-un produs comercial, anunță întâi printr-un [issue](../../issues). Proiect independent, fără legătură cu mărcile de aparate sau programe numite aici.
