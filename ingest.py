@@ -6,7 +6,7 @@ import argparse, contextlib, ctypes, datetime as dt, errno, hashlib, json, local
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass, field
 
-VERSION = "0.1.0"
+VERSION = "0.1.1"
 WIN = os.name == "nt"
 PHOTO = {".nef", ".nrw", ".cr2", ".cr3", ".arw", ".dng", ".raf", ".orf", ".rw2", ".pef", ".jpg", ".jpeg", ".heic", ".hif", ".heif"}
 VIDEO = {".mp4", ".mov", ".mts", ".m2ts", ".avi", ".mxf", ".crm", ".braw", ".insv", ".360", ".nev", ".r3d"}
