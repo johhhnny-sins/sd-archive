@@ -81,7 +81,7 @@ py ingest.py verify "D:\Nunti\Ana & Mihai"
 | | |
 |---|---|
 | Copiere, verificare, oprire, reluare | Teste automate, plus 120 de NEF-uri reale și 3 filme de pe Nikon Z6 II și D750, comparate cu alt instrument MD5 |
-| Carduri reale în cititor | **Încă netestat** |
+| Carduri reale în cititor | Testat de autor |
 | Canon, Sony, Fujifilm, DJI | **Încă netestat.** Aparatul nu e recunoscut din fișiere CR3 sau de pe carduri doar cu video: alegi tu folderul |
 | Mac și Linux | **Netestat** |
 

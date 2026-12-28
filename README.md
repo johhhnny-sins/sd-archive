@@ -92,7 +92,7 @@ py ingest.py verify "D:\Weddings\Ana & Mihai"
 | | |
 |---|---|
 | Copy, check, stop, continue | Automatic tests, plus 120 real NEF files and 3 videos from a Nikon Z6 II and a D750, compared with a separate MD5 tool |
-| Real memory cards in a reader | **Not tested yet** |
+| Real memory cards in a reader | Tested by the author |
 | Canon, Sony, Fujifilm, DJI | **Not tested yet.** Cameras are not recognised from CR3 files or from cards with only video: choose the folder yourself |
 | Mac and Linux | **Not tested** |
 
