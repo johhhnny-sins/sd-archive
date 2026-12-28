@@ -1,6 +1,6 @@
 # SD Archive: backup verificat pentru carduri SD, după ședințe foto și video
 
-![Un card de memorie copiat pe două discuri, cu ambele copii verificate](images/banner.png)
+![O mână care ține un card SD în fața titlului SD Archive](images/banner.png)
 
 [English](README.md) · [中文](README.zh-CN.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية](README.ar.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · **Română**
 
@@ -142,3 +142,5 @@ Deschide un [issue](../../issues) cu modelul aparatului, tipurile de fișiere de
 ## Licență
 
 [PolyForm Noncommercial 1.0.0](LICENSE). Gratuit, inclusiv pentru ședințele tale foto și video plătite. Dacă vrei să îl vinzi, să îl oferi ca serviciu sau să îl incluzi într-un produs comercial, anunță întâi printr-un [issue](../../issues). Proiect independent, fără legătură cu mărcile de aparate sau programe numite aici.
+
+Bannerul folosește o poză de pe [Pixabay](https://pixabay.com/photos/map-memory-card-technology-1189403/), care rămâne sub [licența Pixabay](https://pixabay.com/service/license-summary/).

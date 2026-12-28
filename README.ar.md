@@ -2,7 +2,7 @@
 
 # نسخ بطاقات SD احتياطيًا والتحقق منها بعد جلسات التصوير: أداة SD Archive
 
-![بطاقة ذاكرة منسوخة إلى قرصين مع التحقق من النسختين](images/banner.png)
+![يد تمسك بطاقة SD أمام عنوان SD Archive](images/banner.png)
 
 [English](README.md) · [中文](README.zh-CN.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · **العربية** · [Français](README.fr.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Română](README.ro.md)
 
@@ -153,5 +153,7 @@ py ingest.py verify "D:\Weddings\Ana & Mihai"
 ## الترخيص
 
 رخصة [PolyForm Noncommercial 1.0.0](LICENSE). مجاني، حتى في أعمال التصوير والفيديو المدفوعة التي تنفّذها بنفسك. إذا أردت بيعه أو تقديمه كخدمة أو دمجه في منتج تجاري، فاسأل أولًا عبر [issue](../../issues). مشروع مستقل لا علاقة له بعلامات الكاميرات أو البرامج المذكورة هنا.
+
+صورة اللافتة من [Pixabay](https://pixabay.com/photos/map-memory-card-technology-1189403/)، وتبقى خاضعة لـ[رخصة محتوى Pixabay](https://pixabay.com/service/license-summary/).
 
 </div>

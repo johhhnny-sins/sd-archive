@@ -1,6 +1,6 @@
 # SD Archive : sauvegarde vérifiée de cartes SD pour photographes et vidéastes
 
-![Une carte mémoire copiée sur deux disques, les deux copies vérifiées](images/banner.png)
+![Une main tient une carte SD devant le titre SD Archive](images/banner.png)
 
 [English](README.md) · [中文](README.zh-CN.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية](README.ar.md) · **Français** · [日本語](README.ja.md) · [한국어](README.ko.md) · [Română](README.ro.md)
 
@@ -144,3 +144,5 @@ Ouvrez une [issue](../../issues) en indiquant votre boîtier, les types de fichi
 ## Licence
 
 [PolyForm Noncommercial 1.0.0](LICENSE). Gratuit, y compris pour vos propres prestations photo et vidéo rémunérées. Pour le vendre, le proposer comme service ou l’intégrer à un produit commercial, demandez d’abord dans une [issue](../../issues). Projet indépendant, sans lien avec les marques d’appareils ou de logiciels citées ici.
+
+La bannière utilise une photo de [Pixabay](https://pixabay.com/photos/map-memory-card-technology-1189403/), qui reste soumise à la [licence de contenu Pixabay](https://pixabay.com/service/license-summary/).

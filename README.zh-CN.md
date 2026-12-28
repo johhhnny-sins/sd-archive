@@ -1,6 +1,6 @@
 # SD Archive：摄影与视频拍摄后的 SD 卡备份与校验工具
 
-![一张存储卡复制到两块硬盘，两份副本均已校验](images/banner.png)
+![一只手拿着 SD 卡，背后是 SD Archive 标题](images/banner.png)
 
 [English](README.md) · **中文** · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية](README.ar.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Română](README.ro.md)
 
@@ -144,3 +144,5 @@ py ingest.py verify "D:\Weddings\Ana & Mihai"
 ## 许可证
 
 [PolyForm Noncommercial 1.0.0](LICENSE)。可免费使用，包括用于你自己的收费摄影和视频工作。如果要出售、作为服务提供或集成到商业产品中，请先通过 [issue](../../issues) 联系。本项目为独立项目，与文中提到的相机和软件品牌无关。
+
+横幅中的照片来自 [Pixabay](https://pixabay.com/photos/map-memory-card-technology-1189403/)，仍适用 [Pixabay 内容许可](https://pixabay.com/service/license-summary/)。

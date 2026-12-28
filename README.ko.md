@@ -1,6 +1,6 @@
 # SD Archive: 사진·영상 촬영 후 SD 카드 백업 및 검증 도구
 
-![메모리 카드 한 장을 드라이브 두 개에 복사하고 두 사본을 모두 검증한 모습](images/banner.png)
+![SD Archive 제목 앞에서 SD 카드를 든 손](images/banner.png)
 
 [English](README.md) · [中文](README.zh-CN.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية](README.ar.md) · [Français](README.fr.md) · [日本語](README.ja.md) · **한국어** · [Română](README.ro.md)
 
@@ -144,3 +144,5 @@ py ingest.py verify "D:\Weddings\Ana & Mihai"
 ## 라이선스
 
 [PolyForm Noncommercial 1.0.0](LICENSE). 직접 맡은 유료 사진·영상 작업을 포함해 무료로 쓸 수 있습니다. 판매하거나 서비스로 제공하거나 상용 제품에 넣으려면 먼저 [issue](../../issues)로 문의하세요. 독립 프로젝트이며 여기에 언급된 카메라 및 소프트웨어 브랜드와 관련이 없습니다.
+
+배너 사진은 [Pixabay](https://pixabay.com/photos/map-memory-card-technology-1189403/)에서 가져왔으며 [Pixabay 콘텐츠 라이선스](https://pixabay.com/service/license-summary/)가 적용됩니다.

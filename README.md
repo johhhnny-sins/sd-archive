@@ -1,6 +1,6 @@
 # SD Archive: SD Card Backup and Verification for Photo and Video Shoots
 
-![A memory card copied to two drives, both copies verified](images/banner.png)
+![A hand holding an SD card in front of the title SD Archive](images/banner.png)
 
 **English** · [中文](README.zh-CN.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية](README.ar.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Română](README.ro.md)
 
@@ -142,3 +142,5 @@ Open an [issue](../../issues) with your camera model, the file types on the card
 ## License
 
 [PolyForm Noncommercial 1.0.0](LICENSE). Free, including for your own paid photo and video work. To sell it, offer it as a service or build it into a commercial product, ask first in an [issue](../../issues). Independent project, not affiliated with the camera or software brands named here.
+
+The banner uses a photo from [Pixabay](https://pixabay.com/photos/map-memory-card-technology-1189403/), which stays under the [Pixabay Content License](https://pixabay.com/service/license-summary/).

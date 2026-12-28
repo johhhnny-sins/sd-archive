@@ -1,6 +1,6 @@
 # SD Archive: copia de seguridad verificada de tarjetas SD para fotógrafos y videógrafos
 
-![Una tarjeta de memoria copiada en dos discos, con ambas copias verificadas](images/banner.png)
+![Una mano sostiene una tarjeta SD delante del título SD Archive](images/banner.png)
 
 [English](README.md) · [中文](README.zh-CN.md) · [हिन्दी](README.hi.md) · **Español** · [العربية](README.ar.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Română](README.ro.md)
 
@@ -144,3 +144,5 @@ Abre un [issue](../../issues) con el modelo de tu cámara, los tipos de archivo 
 ## Licencia
 
 [PolyForm Noncommercial 1.0.0](LICENSE). Gratis, también para tus propios trabajos de foto y vídeo pagados. Si quieres venderlo, ofrecerlo como servicio o incluirlo en un producto comercial, pregunta antes en un [issue](../../issues). Proyecto independiente, sin relación con las marcas de cámaras o programas mencionadas aquí.
+
+El banner usa una foto de [Pixabay](https://pixabay.com/photos/map-memory-card-technology-1189403/), que sigue sujeta a la [licencia de contenido de Pixabay](https://pixabay.com/service/license-summary/).

@@ -1,6 +1,6 @@
 # SD Archive：撮影後の SD カードを 2 か所にバックアップし、照合するツール
 
-![1 枚のメモリーカードを 2 台のドライブにコピーし、両方を照合済み](images/banner.png)
+![SD Archive のタイトルの前で SD カードを持つ手](images/banner.png)
 
 [English](README.md) · [中文](README.zh-CN.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية](README.ar.md) · [Français](README.fr.md) · **日本語** · [한국어](README.ko.md) · [Română](README.ro.md)
 
@@ -144,3 +144,5 @@ py ingest.py verify "D:\Weddings\Ana & Mihai"
 ## ライセンス
 
 [PolyForm Noncommercial 1.0.0](LICENSE)。ご自身が有償で請け負う写真や動画の仕事も含め、無料で使えます。販売、サービスとしての提供、商用製品への組み込みを希望する場合は、事前に [issue](../../issues) でお問い合わせください。本プロジェクトは独立したもので、ここに挙げたカメラやソフトウェアのブランドとは関係ありません。
+
+バナーの写真は [Pixabay](https://pixabay.com/photos/map-memory-card-technology-1189403/) のもので、[Pixabay コンテンツライセンス](https://pixabay.com/service/license-summary/)が適用されます。

@@ -1,6 +1,6 @@
 # SD Archive: फ़ोटो और वीडियो शूट के बाद SD कार्ड का बैकअप और जाँच
 
-![एक मेमोरी कार्ड दो ड्राइव पर कॉपी किया गया, दोनों कॉपी जाँची हुई](images/banner.png)
+![SD Archive शीर्षक के सामने SD कार्ड पकड़े हुए एक हाथ](images/banner.png)
 
 [English](README.md) · [中文](README.zh-CN.md) · **हिन्दी** · [Español](README.es.md) · [العربية](README.ar.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Română](README.ro.md)
 
@@ -144,3 +144,5 @@ py ingest.py verify "D:\Weddings\Ana & Mihai"
 ## लाइसेंस
 
 [PolyForm Noncommercial 1.0.0](LICENSE)। मुफ़्त, आपके अपने पैसे लेकर किए गए फ़ोटो और वीडियो काम के लिए भी। इसे बेचने, सेवा के रूप में देने या किसी व्यावसायिक उत्पाद में शामिल करने से पहले [issue](../../issues) में पूछें। यह स्वतंत्र प्रोजेक्ट है और यहाँ बताए गए कैमरा या सॉफ़्टवेयर ब्रांड से इसका कोई संबंध नहीं है।
+
+बैनर की फ़ोटो [Pixabay](https://pixabay.com/photos/map-memory-card-technology-1189403/) से ली गई है और उस पर [Pixabay का कंटेंट लाइसेंस](https://pixabay.com/service/license-summary/) लागू रहता है।
