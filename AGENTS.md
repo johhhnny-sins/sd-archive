@@ -40,3 +40,5 @@ Check an event again later: `py ingest.py verify "D:\Weddings\Ana & Mihai"`
 - Anything that touches a card must stay read-only.
 - Texts exist in English and Romanian in both files. The README exists in 9 languages. Change all of them together.
 - Tests: `py -B tests\test_ingest.py`. `build.ps1` runs them and builds the ZIP.
+- `images/demo.gif` is a 10 to 15 second recording of real output. Record it again when the output changes.
+- “More free tools” lists the author’s other public tools. When a new one is published, add it here, in all 9 languages.

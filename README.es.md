@@ -26,6 +26,8 @@ SD Archive es un programa gratuito para Windows pensado para fotógrafos y equip
 
 La ventana y los mensajes del programa están en inglés y rumano.
 
+![Demostración: SD Archive](images/demo.gif)
+
 ## Qué se ha probado
 
 | Qué | Estado |
@@ -136,6 +138,17 @@ Al terminar la copia, SD Archive te da los comandos del paso 3 con la carpeta co
 **Mi tarjeta no aparece en la lista.** Comprueba que Windows la muestre como unidad, o pulsa **Add folder...** y elígela.
 
 **Windows dice que protegió mi PC.** El programa no está firmado. Puedes leer antes el código aquí y luego elegir **Más información → Ejecutar de todas formas**, o ejecutar `py ingest.py`.
+
+## Más herramientas gratuitas
+
+- [Wedding Auto Exposure](https://github.com/johhhnny-sins/lightroom-wedding-auto-exposure/blob/main/README.es.md): Exposición y balance de blancos por lotes en Lightroom Classic, aprendidos de tus propias ediciones
+- [RAW Cleanup](https://github.com/johhhnny-sins/raw-cleanup/blob/main/README.es.md): Encuentra las fotos RAW que nunca exportaste y las aparta
+- [Photo Archive Shrinker](https://github.com/johhhnny-sins/photo-archive-shrinker/blob/main/README.es.md): Reduce las fotos JPG entregadas a cerca de un tercio, con opción de deshacer
+- [Android Photo Backup](https://github.com/johhhnny-sins/android-photo-backup/blob/main/README.es.md): Copia fotos de un móvil Android al PC por USB, con verificación
+- [Debloat Android](https://github.com/johhhnny-sins/debloat-android/blob/main/README.es.md): Desactiva el bloatware de Android por ADB, sin root y reversible
+- [Debloat LG TV](https://github.com/johhhnny-sins/debloat-lg-tv/blob/main/README.es.md): Libera memoria en un televisor LG webOS con root
+- [Live Radio Translator](https://github.com/johhhnny-sins/live-radio-translator/blob/main/README.es.md): Convierte la radio extranjera en texto en tu PC, con un servidor MCP para Claude
+- [WordPress Git Backup](https://github.com/johhhnny-sins/wordpress-git-backup/blob/main/README.es.md): Guarda en Git el historial de tus páginas y entradas de WordPress
 
 ## Contribuir
 

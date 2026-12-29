@@ -24,6 +24,8 @@ SD Archive is a free Windows tool for photographers and video crews. It copies y
 
 ![The window after three cards](images/window.png)
 
+![Demo: SD Archive](images/demo.gif)
+
 ## What has been tested
 
 | What | Status |
@@ -134,6 +136,17 @@ When the copy is done, SD Archive gives you the commands for step 3 with the rig
 **My card does not appear in the list.** Check that Windows shows it as a drive, or press **Add folder...** and choose it.
 
 **Windows says it protected my PC.** The program is not signed. You can read the code here first, then choose **More info → Run anyway**, or run `py ingest.py`.
+
+## More free tools
+
+- [Wedding Auto Exposure](https://github.com/johhhnny-sins/lightroom-wedding-auto-exposure): Batch exposure and white balance in Lightroom Classic, learned from your own edits
+- [RAW Cleanup](https://github.com/johhhnny-sins/raw-cleanup): Find the RAW photos you never exported and move them aside
+- [Photo Archive Shrinker](https://github.com/johhhnny-sins/photo-archive-shrinker): Make delivered JPG photos about three times smaller, with undo
+- [Android Photo Backup](https://github.com/johhhnny-sins/android-photo-backup): Copy photos from an Android phone to a PC over USB, verified
+- [Debloat Android](https://github.com/johhhnny-sins/debloat-android): Turn off Android bloatware over ADB, no root, reversible
+- [Debloat LG TV](https://github.com/johhhnny-sins/debloat-lg-tv): Free up memory on a rooted LG webOS TV
+- [Live Radio Translator](https://github.com/johhhnny-sins/live-radio-translator): Turn foreign radio into text on your PC, with an MCP server for Claude
+- [WordPress Git Backup](https://github.com/johhhnny-sins/wordpress-git-backup): Keep the history of your WordPress pages and posts in Git
 
 ## Contributing
 

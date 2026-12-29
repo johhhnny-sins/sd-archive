@@ -24,6 +24,8 @@ SD Archive e un program gratuit de Windows pentru fotografi și videografi. Copi
 
 ![Fereastra după trei carduri](images/window.ro.png)
 
+![Demo: SD Archive](images/demo.gif)
+
 ## Ce s-a testat
 
 | Ce | Stare |
@@ -134,6 +136,17 @@ După copiere, SD Archive îți dă comenzile pentru pasul 3, cu folderul comple
 **Cardul nu apare în listă.** Verifică dacă Windows îl arată ca disc sau apasă **Adaugă folder...** și alege-l.
 
 **Windows spune că mi-a protejat PC-ul.** Programul nu e semnat. Poți citi întâi codul de aici, apoi alegi **Mai multe informații → Executare oricum**, sau rulezi `py ingest.py`.
+
+## Alte unelte gratuite
+
+- [Wedding Auto Exposure](https://github.com/johhhnny-sins/lightroom-wedding-auto-exposure/blob/main/README.ro.md): Expunere și temperatură de culoare în serie în Lightroom Classic, învățate din editările tale
+- [RAW Cleanup](https://github.com/johhhnny-sins/raw-cleanup/blob/main/README.ro.md): Găsește pozele RAW pe care nu le-ai exportat și le mută separat
+- [Photo Archive Shrinker](https://github.com/johhhnny-sins/photo-archive-shrinker/blob/main/README.ro.md): Face pozele JPG livrate de vreo trei ori mai mici, cu anulare
+- [Android Photo Backup](https://github.com/johhhnny-sins/android-photo-backup/blob/main/README.ro.md): Copiază pozele de pe un telefon Android pe PC prin USB, cu verificare
+- [Debloat Android](https://github.com/johhhnny-sins/debloat-android/blob/main/README.ro.md): Oprește aplicațiile inutile de pe Android prin ADB, fără root, reversibil
+- [Debloat LG TV](https://github.com/johhhnny-sins/debloat-lg-tv/blob/main/README.ro.md): Eliberează memorie pe un televizor LG webOS cu root
+- [Live Radio Translator](https://github.com/johhhnny-sins/live-radio-translator/blob/main/README.ro.md): Transformă radioul străin în text pe PC-ul tău, cu server MCP pentru Claude
+- [WordPress Git Backup](https://github.com/johhhnny-sins/wordpress-git-backup/blob/main/README.ro.md): Păstrează în Git istoricul paginilor și articolelor WordPress
 
 ## Contribuie
 

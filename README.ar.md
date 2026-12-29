@@ -27,6 +27,8 @@
 
 نافذة البرنامج ورسائله متاحة بالإنجليزية والرومانية.
 
+![عرض توضيحي: SD Archive](images/demo.gif)
+
 ## ما الذي تم اختباره
 
 | العنصر | الحالة |
@@ -145,6 +147,17 @@ py ingest.py verify "D:\Weddings\Ana & Mihai"
 **بطاقتي لا تظهر في القائمة.** تأكد من أن Windows يعرضها كمحرك أقراص، أو اضغط **Add folder...** واخترها.
 
 **يقول Windows إنه حمى حاسوبي.** البرنامج غير موقّع رقميًا. يمكنك قراءة الكود هنا أولًا، ثم اختيار **More info ← Run anyway**، أو تشغيل `py ingest.py`.
+
+## المزيد من الأدوات المجانية
+
+- [Wedding Auto Exposure](https://github.com/johhhnny-sins/lightroom-wedding-auto-exposure/blob/main/README.ar.md): ضبط التعريض وتوازن اللون الأبيض دفعة واحدة في Lightroom Classic، بالتعلّم من تعديلاتك
+- [RAW Cleanup](https://github.com/johhhnny-sins/raw-cleanup/blob/main/README.ar.md): العثور على صور RAW التي لم تصدّرها ونقلها إلى مجلد منفصل
+- [Photo Archive Shrinker](https://github.com/johhhnny-sins/photo-archive-shrinker/blob/main/README.ar.md): تصغير صور JPG المسلَّمة إلى نحو الثلث، مع إمكانية التراجع
+- [Android Photo Backup](https://github.com/johhhnny-sins/android-photo-backup/blob/main/README.ar.md): نسخ الصور من هاتف Android إلى الحاسوب عبر USB مع التحقق منها
+- [Debloat Android](https://github.com/johhhnny-sins/debloat-android/blob/main/README.ar.md): تعطيل تطبيقات Android غير الضرورية عبر ADB، دون روت وقابل للتراجع
+- [Debloat LG TV](https://github.com/johhhnny-sins/debloat-lg-tv/blob/main/README.ar.md): تحرير الذاكرة على تلفاز LG webOS يعمل بصلاحيات الروت
+- [Live Radio Translator](https://github.com/johhhnny-sins/live-radio-translator/blob/main/README.ar.md): تحويل الإذاعات الأجنبية إلى نص على حاسوبك، مع خادم MCP لـ Claude
+- [WordPress Git Backup](https://github.com/johhhnny-sins/wordpress-git-backup/blob/main/README.ar.md): حفظ سجل صفحات ومقالات WordPress في Git
 
 ## المساهمة
 

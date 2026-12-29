@@ -26,6 +26,8 @@ SD Archive 是一款面向摄影师和视频团队的免费 Windows 工具。它
 
 程序窗口和提示信息提供英语和罗马尼亚语。
 
+![演示: SD Archive](images/demo.gif)
+
 ## 测试情况
 
 | 项目 | 状态 |
@@ -136,6 +138,17 @@ py ingest.py verify "D:\Weddings\Ana & Mihai"
 **列表中没有我的卡。** 请确认 Windows 将它显示为驱动器，或点击 **Add folder...** 手动选择。
 
 **Windows 提示“已保护你的电脑”。** 程序没有数字签名。你可以先在这里查看代码，再选择**更多信息 → 仍要运行**，或者直接运行 `py ingest.py`。
+
+## 更多免费工具
+
+- [Wedding Auto Exposure](https://github.com/johhhnny-sins/lightroom-wedding-auto-exposure/blob/main/README.zh-CN.md): 在 Lightroom Classic 中批量调整曝光和白平衡，从你自己的修图中学习
+- [RAW Cleanup](https://github.com/johhhnny-sins/raw-cleanup/blob/main/README.zh-CN.md): 找出从未导出的 RAW 照片并移到单独的文件夹
+- [Photo Archive Shrinker](https://github.com/johhhnny-sins/photo-archive-shrinker/blob/main/README.zh-CN.md): 将已交付的 JPG 照片缩小到约三分之一，可撤销
+- [Android Photo Backup](https://github.com/johhhnny-sins/android-photo-backup/blob/main/README.zh-CN.md): 通过 USB 将安卓手机照片复制到电脑并校验
+- [Debloat Android](https://github.com/johhhnny-sins/debloat-android/blob/main/README.zh-CN.md): 通过 ADB 停用安卓预装软件，无需 root，可恢复
+- [Debloat LG TV](https://github.com/johhhnny-sins/debloat-lg-tv/blob/main/README.zh-CN.md): 为已 root 的 LG webOS 电视释放内存
+- [Live Radio Translator](https://github.com/johhhnny-sins/live-radio-translator/blob/main/README.zh-CN.md): 在电脑上把外语广播转成文字，并为 Claude 提供 MCP 服务器
+- [WordPress Git Backup](https://github.com/johhhnny-sins/wordpress-git-backup/blob/main/README.zh-CN.md): 用 Git 保存 WordPress 页面和文章的历史记录
 
 ## 参与贡献
 

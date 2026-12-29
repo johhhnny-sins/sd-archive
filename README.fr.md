@@ -26,6 +26,8 @@ SD Archive est un outil Windows gratuit pour les photographes et les équipes vi
 
 La fenêtre et les messages du programme sont en anglais et en roumain.
 
+![Démonstration: SD Archive](images/demo.gif)
+
 ## Ce qui a été testé
 
 | Élément | État |
@@ -136,6 +138,17 @@ Une fois la copie terminée, SD Archive vous donne les commandes de l’étape 3
 **Ma carte n’apparaît pas dans la liste.** Vérifiez que Windows l’affiche comme un lecteur, ou cliquez sur **Add folder...** et choisissez-la.
 
 **Windows indique qu’il a protégé mon ordinateur.** Le programme n’est pas signé. Vous pouvez d’abord lire le code ici, puis choisir **Informations complémentaires → Exécuter quand même**, ou lancer `py ingest.py`.
+
+## D’autres outils gratuits
+
+- [Wedding Auto Exposure](https://github.com/johhhnny-sins/lightroom-wedding-auto-exposure/blob/main/README.fr.md): Exposition et balance des blancs par lot dans Lightroom Classic, apprises de vos propres retouches
+- [RAW Cleanup](https://github.com/johhhnny-sins/raw-cleanup/blob/main/README.fr.md): Trouve les photos RAW jamais exportées et les met de côté
+- [Photo Archive Shrinker](https://github.com/johhhnny-sins/photo-archive-shrinker/blob/main/README.fr.md): Réduit les photos JPG livrées à environ un tiers, avec annulation
+- [Android Photo Backup](https://github.com/johhhnny-sins/android-photo-backup/blob/main/README.fr.md): Copie les photos d’un téléphone Android vers un PC en USB, avec vérification
+- [Debloat Android](https://github.com/johhhnny-sins/debloat-android/blob/main/README.fr.md): Désactive les applications inutiles d’Android via ADB, sans root, réversible
+- [Debloat LG TV](https://github.com/johhhnny-sins/debloat-lg-tv/blob/main/README.fr.md): Libère de la mémoire sur un téléviseur LG webOS rooté
+- [Live Radio Translator](https://github.com/johhhnny-sins/live-radio-translator/blob/main/README.fr.md): Transforme la radio étrangère en texte sur votre PC, avec un serveur MCP pour Claude
+- [WordPress Git Backup](https://github.com/johhhnny-sins/wordpress-git-backup/blob/main/README.fr.md): Garde dans Git l’historique de vos pages et articles WordPress
 
 ## Contribuer
 

@@ -26,6 +26,8 @@ SD Archive는 사진가와 영상 팀을 위한 무료 Windows 도구입니다. 
 
 프로그램 창과 메시지는 영어와 루마니아어로 제공됩니다.
 
+![데모: SD Archive](images/demo.gif)
+
 ## 테스트 현황
 
 | 항목 | 상태 |
@@ -136,6 +138,17 @@ py ingest.py verify "D:\Weddings\Ana & Mihai"
 **카드가 목록에 보이지 않습니다.** Windows에서 드라이브로 보이는지 확인하거나 **Add folder...**를 눌러 직접 선택하세요.
 
 **Windows에서 PC를 보호했다는 메시지가 나옵니다.** 서명되지 않은 프로그램이기 때문입니다. 여기서 코드를 먼저 확인한 뒤 **추가 정보 → 실행**을 선택하거나 `py ingest.py`를 실행하세요.
+
+## 다른 무료 도구
+
+- [Wedding Auto Exposure](https://github.com/johhhnny-sins/lightroom-wedding-auto-exposure/blob/main/README.ko.md): Lightroom Classic에서 노출과 화이트 밸런스를 일괄 보정, 내 편집에서 학습
+- [RAW Cleanup](https://github.com/johhhnny-sins/raw-cleanup/blob/main/README.ko.md): 내보내지 않은 RAW 사진을 찾아 따로 옮기기
+- [Photo Archive Shrinker](https://github.com/johhhnny-sins/photo-archive-shrinker/blob/main/README.ko.md): 납품한 JPG 사진을 약 3분의 1 크기로 축소, 되돌리기 가능
+- [Android Photo Backup](https://github.com/johhhnny-sins/android-photo-backup/blob/main/README.ko.md): Android 휴대폰 사진을 USB로 PC에 복사하고 검증
+- [Debloat Android](https://github.com/johhhnny-sins/debloat-android/blob/main/README.ko.md): ADB로 Android 불필요한 앱 비활성화, 루팅 불필요, 되돌리기 가능
+- [Debloat LG TV](https://github.com/johhhnny-sins/debloat-lg-tv/blob/main/README.ko.md): 루팅된 LG webOS TV의 메모리 확보
+- [Live Radio Translator](https://github.com/johhhnny-sins/live-radio-translator/blob/main/README.ko.md): 외국 라디오를 PC에서 텍스트로 변환, Claude용 MCP 서버 포함
+- [WordPress Git Backup](https://github.com/johhhnny-sins/wordpress-git-backup/blob/main/README.ko.md): WordPress 페이지와 글의 변경 기록을 Git에 저장
 
 ## 기여하기
 

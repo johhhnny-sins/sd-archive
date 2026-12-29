@@ -26,6 +26,8 @@ SD Archive फ़ोटोग्राफ़रों और वीडियो 
 
 प्रोग्राम की विंडो और संदेश अंग्रेज़ी और रोमानियाई में हैं।
 
+![डेमो: SD Archive](images/demo.gif)
+
 ## क्या जाँचा गया है
 
 | क्या | स्थिति |
@@ -136,6 +138,17 @@ py ingest.py verify "D:\Weddings\Ana & Mihai"
 **मेरा कार्ड सूची में नहीं दिखता।** देखें कि Windows उसे ड्राइव की तरह दिखा रहा है या नहीं, या **Add folder...** दबाकर उसे चुनें।
 
 **Windows कहता है कि उसने मेरे PC को सुरक्षित रखा।** प्रोग्राम पर डिजिटल सिग्नेचर नहीं है। पहले यहाँ कोड पढ़ सकते हैं, फिर **More info → Run anyway** चुनें, या `py ingest.py` चलाएँ।
+
+## और मुफ़्त टूल
+
+- [Wedding Auto Exposure](https://github.com/johhhnny-sins/lightroom-wedding-auto-exposure/blob/main/README.hi.md): Lightroom Classic में एक साथ कई फ़ोटो का एक्सपोज़र और व्हाइट बैलेंस, आपकी अपनी एडिटिंग से सीखकर
+- [RAW Cleanup](https://github.com/johhhnny-sins/raw-cleanup/blob/main/README.hi.md): वे RAW फ़ोटो ढूँढता है जिन्हें आपने कभी एक्सपोर्ट नहीं किया और उन्हें अलग रखता है
+- [Photo Archive Shrinker](https://github.com/johhhnny-sins/photo-archive-shrinker/blob/main/README.hi.md): डिलीवर की गई JPG फ़ोटो को लगभग एक तिहाई आकार का बनाता है, वापस लाने की सुविधा के साथ
+- [Android Photo Backup](https://github.com/johhhnny-sins/android-photo-backup/blob/main/README.hi.md): Android फ़ोन की फ़ोटो USB से PC पर कॉपी करता है और जाँचता है
+- [Debloat Android](https://github.com/johhhnny-sins/debloat-android/blob/main/README.hi.md): ADB से Android के बेकार ऐप बंद करता है, बिना रूट, वापस चालू किए जा सकते हैं
+- [Debloat LG TV](https://github.com/johhhnny-sins/debloat-lg-tv/blob/main/README.hi.md): रूट किए हुए LG webOS टीवी की मेमोरी खाली करता है
+- [Live Radio Translator](https://github.com/johhhnny-sins/live-radio-translator/blob/main/README.hi.md): विदेशी रेडियो को आपके PC पर टेक्स्ट में बदलता है, Claude के लिए MCP सर्वर के साथ
+- [WordPress Git Backup](https://github.com/johhhnny-sins/wordpress-git-backup/blob/main/README.hi.md): WordPress के पेज और पोस्ट का इतिहास Git में रखता है
 
 ## योगदान
 
