@@ -12,6 +12,12 @@ SD Archive es un programa gratuito para Windows pensado para fotógrafos y equip
 <a href="https://buy.stripe.com/5kQ8wQ01hbys7MVbGQ5wI01"><img src="https://img.shields.io/badge/Deja_una_propina-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="Deja una propina" height="46"></a>
 </p>
 
+**Por qué esta**
+
+- **Siempre verifica**: vuelve a leer las dos copias del disco y las compara con MD5
+- **Gratis, también para trabajos pagados**: dos copias a la vez, sin comprar licencia
+- **Pensada para eventos**: puede copiar solo el día del evento, hasta las 06:00, y avisa si el reloj de una cámara parece mal
+
 > [!NOTE]
 > **Versión inicial (0.1).** En los primeros eventos, revisa tú también las copias antes de formatear una tarjeta.
 

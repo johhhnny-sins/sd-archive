@@ -12,6 +12,12 @@ SD Archive 是一款面向摄影师和视频团队的免费 Windows 工具。它
 <a href="https://buy.stripe.com/5kQ8wQ01hbys7MVbGQ5wI01"><img src="https://img.shields.io/badge/%E6%89%93%E8%B5%8F%E6%94%AF%E6%8C%81-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="打赏支持" height="46"></a>
 </p>
 
+**为什么选它**
+
+- **始终校验**：两份副本都会从硬盘读回，并用 MD5 比对
+- **免费，付费拍摄也可用**：同时制作两份副本，无需购买许可
+- **专为活动拍摄设计**：可只复制活动当天到次日 06:00 的文件，并在相机时钟异常时提醒你
+
 > [!NOTE]
 > **早期版本（0.1）。** 最初几次使用时，请先自己检查副本，再格式化存储卡。
 

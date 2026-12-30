@@ -12,6 +12,12 @@ SD Archive는 사진가와 영상 팀을 위한 무료 Windows 도구입니다. 
 <a href="https://buy.stripe.com/5kQ8wQ01hbys7MVbGQ5wI01"><img src="https://img.shields.io/badge/%ED%8C%81_%EB%B3%B4%EB%82%B4%EA%B8%B0-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="팁 보내기" height="46"></a>
 </p>
 
+**이 도구를 고르는 이유**
+
+- **항상 검증**: 두 복사본을 드라이브에서 다시 읽어 MD5로 비교합니다
+- **무료, 유료 촬영에도 사용 가능**: 라이선스 구매 없이 두 곳에 동시에 복사
+- **행사 촬영용**: 행사 당일부터 다음 날 06:00까지만 복사할 수 있고, 카메라 시계가 이상하면 알려 줍니다
+
 > [!NOTE]
 > **초기 버전(0.1)입니다.** 처음 몇 번은 카드를 포맷하기 전에 사본을 직접 확인하세요.
 

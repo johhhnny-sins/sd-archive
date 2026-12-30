@@ -12,6 +12,12 @@ SD Archive is a free Windows tool for photographers and video crews. It copies y
 <a href="https://buy.stripe.com/5kQ8wQ01hbys7MVbGQ5wI01"><img src="https://img.shields.io/badge/Leave_a_tip-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="Leave a tip" height="46"></a>
 </p>
 
+**Why this one**
+
+- **Always verified**: both copies are read back from the drive and compared with MD5
+- **Free, also for paid shoots**: two copies at once, without a license to buy
+- **Made for events**: it can take only the event day, until 06:00, and warns you when a camera clock looks wrong
+
 > [!NOTE]
 > **Early version (0.1).** For your first events, check the copies yourself before you format a card.
 

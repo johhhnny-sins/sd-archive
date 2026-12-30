@@ -12,6 +12,12 @@ SD Archive est un outil Windows gratuit pour les photographes et les équipes vi
 <a href="https://buy.stripe.com/5kQ8wQ01hbys7MVbGQ5wI01"><img src="https://img.shields.io/badge/Laisser_un_pourboire-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="Laisser un pourboire" height="46"></a>
 </p>
 
+**Pourquoi celui-ci**
+
+- **Toujours vérifié** : les deux copies sont relues sur le disque et comparées avec MD5
+- **Gratuit, même pour les prestations payées** : deux copies à la fois, sans licence à acheter
+- **Fait pour les événements** : il peut ne prendre que le jour J, jusqu’à 06:00, et prévient si l’horloge d’un appareil semble fausse
+
 > [!NOTE]
 > **Première version (0.1).** Lors de vos premiers événements, vérifiez aussi les copies vous-même avant de formater une carte.
 

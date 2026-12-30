@@ -12,6 +12,12 @@ SD Archive e un program gratuit de Windows pentru fotografi și videografi. Copi
 <a href="https://buy.stripe.com/5kQ8wQ01hbys7MVbGQ5wI01"><img src="https://img.shields.io/badge/Las%C4%83_un_bac%C8%99i%C8%99-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="Lasă un bacșiș" height="46"></a>
 </p>
 
+**De ce asta**
+
+- **Mereu verificat**: ambele copii sunt recitite de pe disc și comparate cu MD5
+- **Gratuit, și pentru ședințe plătite**: două copii deodată, fără licență de cumpărat
+- **Făcut pentru evenimente**: poate lua doar ziua evenimentului, până la 06:00, și te avertizează când ceasul unui aparat pare greșit
+
 > [!NOTE]
 > **Versiune de început (0.1).** La primele evenimente, verifică și tu copiile înainte să formatezi un card.
 
