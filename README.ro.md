@@ -119,6 +119,17 @@ Pornește programul în folderul `sd-archive`, apoi lipește:
 
 După copiere, SD Archive îți dă comenzile pentru pasul 3, cu folderul completat.
 
+## Față de alte programe
+
+| Unealtă | Preț | Descărcare pentru Windows |
+|---|---|---|
+| **SD Archive** | **Gratuit** | **17 MB** |
+| [Ingesto 2.20.1](https://github.com/noar-justedit/ingesto) | Gratuit | 125 MB |
+| [OffShoot](https://hedge.co/products/offshoot) | $169 | – |
+| OffShoot Pro | $249 | – |
+
+Verificat pe 30 decembrie 2026. Toate copiază și verifică. Ingesto și OffShoot sunt făcute pentru echipe video și scriu și rapoarte MHL.
+
 ## Alternative
 
 [Ingesto](https://github.com/noar-justedit/ingesto) și [Stow](https://www.lumirastudio.com/stow/) sunt gratuite și făcute pentru echipe video. Alege-le dacă ai nevoie de liste MHL sau rapoarte PDF. SD Archive e făcut pentru fotografi și echipe mici care vor o fereastră simplă și foldere gata făcute.

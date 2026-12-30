@@ -119,6 +119,17 @@ Start your tool in the `sd-archive` folder, then paste:
 
 When the copy is done, SD Archive gives you the commands for step 3 with the right folder filled in.
 
+## How it compares
+
+| Tool | Price | Download for Windows |
+|---|---|---|
+| **SD Archive** | **Free** | **17 MB** |
+| [Ingesto 2.20.1](https://github.com/noar-justedit/ingesto) | Free | 125 MB |
+| [OffShoot](https://hedge.co/products/offshoot) | $169 | – |
+| OffShoot Pro | $249 | – |
+
+Checked on 30 December 2026. All of them copy and verify. Ingesto and OffShoot are made for video crews and can also write MHL reports.
+
 ## Alternatives
 
 [Ingesto](https://github.com/noar-justedit/ingesto) and [Stow](https://www.lumirastudio.com/stow/) are free and made for video crews. Choose them if you need MHL lists or PDF reports. SD Archive is made for photographers and small teams who want a simple window and ready-made folders.

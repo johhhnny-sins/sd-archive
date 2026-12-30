@@ -121,6 +121,17 @@ py ingest.py verify "D:\Weddings\Ana & Mihai"
 
 कॉपी पूरी होने पर SD Archive चरण 3 के कमांड दिखाता है, जिनमें सही फ़ोल्डर पहले से भरा होता है।
 
+## दूसरे टूल से तुलना
+
+| टूल | कीमत | Windows के लिए डाउनलोड |
+|---|---|---|
+| **SD Archive** | **मुफ़्त** | **17 MB** |
+| [Ingesto 2.20.1](https://github.com/noar-justedit/ingesto) | मुफ़्त | 125 MB |
+| [OffShoot](https://hedge.co/products/offshoot) | $169 | – |
+| OffShoot Pro | $249 | – |
+
+30 दिसंबर 2026 को जाँचा गया। ये सभी कॉपी करके जाँच करते हैं। Ingesto और OffShoot वीडियो टीमों के लिए हैं और MHL रिपोर्ट भी बनाते हैं।
+
 ## दूसरे विकल्प
 
 [Ingesto](https://github.com/noar-justedit/ingesto) और [Stow](https://www.lumirastudio.com/stow/) मुफ़्त हैं और वीडियो टीमों के लिए बने हैं। अगर आपको MHL सूची या PDF रिपोर्ट चाहिए तो उन्हें चुनें। SD Archive उन फ़ोटोग्राफ़रों और छोटी टीमों के लिए है जिन्हें आसान विंडो और बने-बनाए फ़ोल्डर चाहिए।

@@ -130,6 +130,17 @@ py ingest.py verify "D:\Weddings\Ana & Mihai"
 
 بعد انتهاء النسخ يعطيك SD Archive أوامر الخطوة 3 وقد وُضع فيها المجلد الصحيح.
 
+## مقارنة بأدوات أخرى
+
+| الأداة | السعر | حجم التنزيل لنظام Windows |
+|---|---|---|
+| **SD Archive** | **مجاني** | **17 MB** |
+| [Ingesto 2.20.1](https://github.com/noar-justedit/ingesto) | مجاني | 125 MB |
+| [OffShoot](https://hedge.co/products/offshoot) | $169 | – |
+| OffShoot Pro | $249 | – |
+
+جرى التحقق في 30 ديسمبر 2026. كلها تنسخ الملفات وتتحقق منها. صُممت Ingesto وOffShoot لفرق الفيديو، ويمكنهما أيضًا إنشاء تقارير MHL.
+
 ## البدائل
 
 [Ingesto](https://github.com/noar-justedit/ingesto) و[Stow](https://www.lumirastudio.com/stow/) أداتان مجانيتان مصمّمتان لفرق الفيديو. اخترهما إذا كنت تحتاج إلى قوائم MHL أو تقارير PDF. أما SD Archive فهو للمصورين والفرق الصغيرة التي تريد نافذة بسيطة ومجلدات جاهزة.

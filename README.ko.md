@@ -121,6 +121,17 @@ py ingest.py verify "D:\Weddings\Ana & Mihai"
 
 복사가 끝나면 SD Archive가 올바른 폴더를 채운 3단계 명령을 보여 줍니다.
 
+## 다른 도구와 비교
+
+| 도구 | 가격 | Windows용 다운로드 |
+|---|---|---|
+| **SD Archive** | **무료** | **17 MB** |
+| [Ingesto 2.20.1](https://github.com/noar-justedit/ingesto) | 무료 | 125 MB |
+| [OffShoot](https://hedge.co/products/offshoot) | $169 | – |
+| OffShoot Pro | $249 | – |
+
+2026년 12월 30일에 확인했습니다. 모두 복사하고 검증합니다. Ingesto와 OffShoot는 영상 팀을 위한 도구이며 MHL 보고서도 만들 수 있습니다.
+
 ## 다른 선택지
 
 [Ingesto](https://github.com/noar-justedit/ingesto)와 [Stow](https://www.lumirastudio.com/stow/)는 영상 팀을 위해 만들어진 무료 도구입니다. MHL 목록이나 PDF 보고서가 필요하다면 이 도구들을 선택하세요. SD Archive는 단순한 창과 미리 정리된 폴더를 원하는 사진가와 소규모 팀을 위해 만들었습니다.
