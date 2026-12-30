@@ -130,7 +130,7 @@ Une fois la copie terminée, SD Archive vous donne les commandes de l’étape 3
 | [OffShoot](https://hedge.co/products/offshoot) | $169 | – |
 | OffShoot Pro | $249 | – |
 
-Vérifié le 30 décembre 2026. Tous copient et vérifient. Ingesto et OffShoot sont conçus pour les équipes vidéo et peuvent aussi créer des rapports MHL.
+Vérifié le 30 décembre 2026. SD Archive et Ingesto relisent toujours les copies et les comparent. OffShoot compare par défaut la taille des fichiers ; la vérification complète est un réglage. Ingesto et OffShoot sont conçus pour les équipes vidéo et peuvent aussi créer des rapports MHL.
 
 ## Alternatives
 

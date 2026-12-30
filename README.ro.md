@@ -128,7 +128,7 @@ După copiere, SD Archive îți dă comenzile pentru pasul 3, cu folderul comple
 | [OffShoot](https://hedge.co/products/offshoot) | $169 | – |
 | OffShoot Pro | $249 | – |
 
-Verificat pe 30 decembrie 2026. Toate copiază și verifică. Ingesto și OffShoot sunt făcute pentru echipe video și scriu și rapoarte MHL.
+Verificat pe 30 decembrie 2026. SD Archive și Ingesto recitesc mereu copiile și le compară. OffShoot compară implicit doar mărimea fișierelor; verificarea completă se alege din setări. Ingesto și OffShoot sunt făcute pentru echipe video și scriu și rapoarte MHL.
 
 ## Alternative
 

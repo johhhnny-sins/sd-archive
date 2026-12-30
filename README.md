@@ -128,7 +128,7 @@ When the copy is done, SD Archive gives you the commands for step 3 with the rig
 | [OffShoot](https://hedge.co/products/offshoot) | $169 | – |
 | OffShoot Pro | $249 | – |
 
-Checked on 30 December 2026. All of them copy and verify. Ingesto and OffShoot are made for video crews and can also write MHL reports.
+Checked on 30 December 2026. SD Archive and Ingesto always read the copies back and compare them. OffShoot compares file sizes by default; full verification is a setting. Ingesto and OffShoot are made for video crews and can also write MHL reports.
 
 ## Alternatives
 

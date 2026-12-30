@@ -139,7 +139,7 @@ py ingest.py verify "D:\Weddings\Ana & Mihai"
 | [OffShoot](https://hedge.co/products/offshoot) | $169 | – |
 | OffShoot Pro | $249 | – |
 
-جرى التحقق في 30 ديسمبر 2026. كلها تنسخ الملفات وتتحقق منها. صُممت Ingesto وOffShoot لفرق الفيديو، ويمكنهما أيضًا إنشاء تقارير MHL.
+جرى التحقق في 30 ديسمبر 2026. تعيد SD Archive وIngesto دائمًا قراءة النسخ ومقارنتها. تقارن OffShoot افتراضيًا أحجام الملفات فقط، والتحقق الكامل خيار في الإعدادات. صُممت Ingesto وOffShoot لفرق الفيديو، ويمكنهما أيضًا إنشاء تقارير MHL.
 
 ## البدائل
 

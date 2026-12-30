@@ -130,7 +130,7 @@ py ingest.py verify "D:\Weddings\Ana & Mihai"
 | [OffShoot](https://hedge.co/products/offshoot) | $169 | – |
 | OffShoot Pro | $249 | – |
 
-30 दिसंबर 2026 को जाँचा गया। ये सभी कॉपी करके जाँच करते हैं। Ingesto और OffShoot वीडियो टीमों के लिए हैं और MHL रिपोर्ट भी बनाते हैं।
+30 दिसंबर 2026 को जाँचा गया। SD Archive और Ingesto हमेशा कॉपी को दोबारा पढ़कर मिलाते हैं। OffShoot डिफ़ॉल्ट रूप से सिर्फ़ फ़ाइल का साइज़ मिलाता है; पूरी जाँच सेटिंग में चुननी होती है। Ingesto और OffShoot वीडियो टीमों के लिए हैं और MHL रिपोर्ट भी बनाते हैं।
 
 ## दूसरे विकल्प
 
